@@ -1,0 +1,9 @@
+kit/
+kit.tar.gz
+prompt.txt
+RUN_LOG.md
+output/
+bundle*.json
+bundle*.tar.gz
+transcripts*.tar.gz
+status*.json
