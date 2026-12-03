@@ -1,6 +1,7 @@
 kit/
 kit.tar.gz
 prompt.txt
+prompt-person.txt
 RUN_LOG.md
 output/
 bundle*.json
